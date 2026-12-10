@@ -3,4 +3,4 @@ i = int(input())
 j = int(input())
 
 print(vegtables)
-print(items[i:j])
+print(vegtables[i:j])
